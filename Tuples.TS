@@ -2,7 +2,7 @@
 
 Unlike a normal array, a tuple defines the data type and position of each element.*/
 
-const employee: [number, string, boolean] =    [101, "sach", true];
+const employee: [number, string, boolean] =    [101, "Sabah", true];
 
 console.log(employee[0]);
 console.log(employee[1]);
