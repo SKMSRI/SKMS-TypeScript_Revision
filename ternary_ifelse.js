@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 //Ternary Operator
 const browser = "Chrome";
 (browser === "Chrome") ? console.log("You are using Chrome") : console.log("You are not using Chrome");
@@ -10,3 +11,4 @@ if (browser1 === "firefox") {
 else {
     console.log("You are not using Firefox");
 }
+//# sourceMappingURL=ternary_ifelse.js.map
