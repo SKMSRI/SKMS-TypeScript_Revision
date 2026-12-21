@@ -19,4 +19,6 @@ function firstNonRepeatedChar(str: string): string | null {
     return null;
 }
 
+
+
 console.log(firstNonRepeatedChar("swiss"));
