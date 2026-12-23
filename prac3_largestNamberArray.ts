@@ -14,6 +14,5 @@ for (let i = 1; i < numbers.length; i++) {
         largest = numbers[i];
     }
 }
-
 // Step 6: Print the largest number
 console.log("Largest Number:", largest);
