@@ -7,7 +7,11 @@ function isPalindrome(str: string): boolean {
     return str === reversed;
 }
 
+
+
 console.log(isPalindrome("madam"));   // true
 console.log(isPalindrome("hello"));   // false
 console.log(isPalindrome("racecar")); // true
 console.log(isPalindrome("level"));   // true
+
+
