@@ -10,4 +10,3 @@ for (let char in charCount) {
     }
 }
 
-
